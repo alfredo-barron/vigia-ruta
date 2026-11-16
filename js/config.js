@@ -11,8 +11,8 @@
 window.VIGIA_CONFIG = {
 
   supabase: {
-    url: "",       // Ej. "https://abcdefghijklmnop.supabase.co"
-    anonKey: ""    // La llave pública: "anon public" o "publishable key" (empieza con eyJ… o sb_publishable_…)
+    url: "https://kehovytisspuswetdjeh.supabase.co",       // Ej. "https://abcdefghijklmnop.supabase.co"
+    anonKey: "sb_publishable_1N-x8ATw7xQuZfiQ1xxPqw_zyER4LL-"    // La llave pública: "anon public" o "publishable key" (empieza con eyJ… o sb_publishable_…)
                    // ⚠️ NUNCA pongas aquí la "service_role" / "secret key"
   },
 
