@@ -1,0 +1,11 @@
+# Configuración para Render (Blueprint). Opcional: también se puede crear el sitio a mano.
+services:
+  - type: web
+    name: vigia-ruta
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache
